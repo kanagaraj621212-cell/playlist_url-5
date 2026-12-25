@@ -834,4 +834,6 @@ https://hlsstream.olidigital.in/adhiralaitv/adhiralaitv/index.m3u8
 #EXTINF:-1 tvg-id="NilaTVSAS" tvg-name-ta="நிலா டிவி" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1789751285.webp" tvg-region="Unknown" group-title="PLC" tvg-chno="374",Nila TV
 http://srvvii.nellaiiptv.com:8033/app-restream/nilatv-sas/index.m3u8
 
+#EXTINF:-1 tvg-id="vedha hd" tvg-name="VEDHA HD" tvg-logo="https://raw.githubusercontent.com/kanagaraj621212-cell/delta-vedhatvstream/main/Vedha%20HD%20Broadcast%20Logo.png" tvg-chno="375",VEDHA HD
+https://vedhatvstream.skystream.in/live/vedha6528/index.m3u8
 
